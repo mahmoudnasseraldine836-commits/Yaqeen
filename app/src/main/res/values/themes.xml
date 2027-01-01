@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RakaatCounter" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="headerTop">#0F3D2B</item>
+        <item name="headerBottom">#2F7A5A</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_primary_container</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+    </style>
+    <!-- Only Retro UI chrome uses the pixel font; sacred reading views are exempt. -->
+    <style name="TextAppearance.Yaqeen.RetroMenu" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/arabic_pixel_2</item>
+        <item name="android:fontFamily">@font/arabic_pixel_2</item>
+    </style>
+    <style name="TextAppearance.Yaqeen.RetroTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/arabic_pixel_2</item>
+        <item name="android:fontFamily">@font/arabic_pixel_2</item>
+    </style>
+    <!-- Pixel Art is entirely optional. All religious fonts/text remain unchanged. -->
+    <style name="ShapeAppearance.Yaqeen.Pixel" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+    <style name="ThemeOverlay.Yaqeen.Pixel" parent="">
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Yaqeen.Pixel</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Yaqeen.Pixel</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Yaqeen.Pixel</item>
+    </style>
+    <!-- Genuine 16-bit panel geometry without touching fonts, Quran, or dua text. -->
+    <style name="ShapeAppearance.Yaqeen.Retro" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+    <style name="ThemeOverlay.Yaqeen.Retro" parent="">
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Yaqeen.Retro</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Yaqeen.Retro</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Yaqeen.Retro</item>
+    </style>
+    <style name="ThemeOverlay.Yaqeen.Oled" parent="">
+        <item name="android:colorBackground">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="colorSurface">#000000</item>
+        <item name="colorSurfaceVariant">#101010</item>
+        <item name="colorOnSurface">#EEEEEE</item>
+        <item name="colorOnSurfaceVariant">#BDBDBD</item>
+        <item name="colorOutline">#444444</item>
+        <item name="headerTop">#000000</item>
+        <item name="headerBottom">#101010</item>
+    </style>
+</resources>

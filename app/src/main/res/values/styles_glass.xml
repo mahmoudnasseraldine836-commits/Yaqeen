@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Drawer panel -->
+    <style name="Widget.Yaqeen.Glass.NavigationView" parent="Widget.Material3.NavigationView">
+        <item name="android:background">@drawable/bg_glass_drawer</item>
+    </style>
+
+    <!-- Dialogs and bottom sheets: near-opaque glass; on Android 12+ the screen behind is blurred (values-v31). -->
+    <style name="ThemeOverlay.Yaqeen.Glass.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="ThemeOverlay.Yaqeen.Glass.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

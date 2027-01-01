@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RakaatCounter.Blue" parent="Theme.RakaatCounter">
+        <item name="headerTop">#0E2F52</item>
+        <item name="headerBottom">#2E6FA8</item>
+        <item name="colorPrimary">#1E6FB8</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D4E6F8</item>
+        <item name="colorOnPrimaryContainer">#0A2E52</item>
+        <item name="colorSecondaryContainer">#D4E6F8</item>
+        <item name="colorOnSecondaryContainer">#0A2E52</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#131C26</item>
+        <item name="colorOnSurfaceVariant">#566574</item>
+        <item name="colorOutline">#D5DEE8</item>
+        <item name="android:colorBackground">#F1F5FA</item>
+        <item name="android:statusBarColor">#F1F5FA</item>
+    </style>
+    <style name="Theme.RakaatCounter.Purple" parent="Theme.RakaatCounter">
+        <item name="headerTop">#2A1A57</item>
+        <item name="headerBottom">#6B4FB3</item>
+        <item name="colorPrimary">#6B4FB3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E4DCF7</item>
+        <item name="colorOnPrimaryContainer">#2A1A57</item>
+        <item name="colorSecondaryContainer">#E4DCF7</item>
+        <item name="colorOnSecondaryContainer">#2A1A57</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1D1727</item>
+        <item name="colorOnSurfaceVariant">#675F75</item>
+        <item name="colorOutline">#E0D9EA</item>
+        <item name="android:colorBackground">#F6F3FA</item>
+        <item name="android:statusBarColor">#F6F3FA</item>
+    </style>
+    <style name="Theme.RakaatCounter.Amber" parent="Theme.RakaatCounter">
+        <item name="headerTop">#3D2800</item>
+        <item name="headerBottom">#A97A1E</item>
+        <item name="colorPrimary">#9A6A12</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#F6E6C2</item>
+        <item name="colorOnPrimaryContainer">#3D2800</item>
+        <item name="colorSecondaryContainer">#F6E6C2</item>
+        <item name="colorOnSecondaryContainer">#3D2800</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#261C0C</item>
+        <item name="colorOnSurfaceVariant">#706552</item>
+        <item name="colorOutline">#E8DFCC</item>
+        <item name="android:colorBackground">#FAF6EE</item>
+        <item name="android:statusBarColor">#FAF6EE</item>
+    </style>
+    <style name="Theme.RakaatCounter.Rose" parent="Theme.RakaatCounter">
+        <item name="headerTop">#4A0F25</item>
+        <item name="headerBottom">#B23A62</item>
+        <item name="colorPrimary">#B23A62</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#F9DCE6</item>
+        <item name="colorOnPrimaryContainer">#4A0F25</item>
+        <item name="colorSecondaryContainer">#F9DCE6</item>
+        <item name="colorOnSecondaryContainer">#4A0F25</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#25151B</item>
+        <item name="colorOnSurfaceVariant">#75606A</item>
+        <item name="colorOutline">#EBDCE2</item>
+        <item name="android:colorBackground">#FAF3F5</item>
+        <item name="android:statusBarColor">#FAF3F5</item>
+    </style>
+    <style name="Theme.RakaatCounter.Red" parent="Theme.RakaatCounter">
+        <item name="headerTop">#4A0D0A</item>
+        <item name="headerBottom">#B3382C</item>
+        <item name="colorPrimary">#B3261E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FADAD6</item>
+        <item name="colorOnPrimaryContainer">#4A0D0A</item>
+        <item name="colorSecondaryContainer">#FADAD6</item>
+        <item name="colorOnSecondaryContainer">#4A0D0A</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#261514</item>
+        <item name="colorOnSurfaceVariant">#75605E</item>
+        <item name="colorOutline">#EBD9D7</item>
+        <item name="android:colorBackground">#FBF3F2</item>
+        <item name="android:statusBarColor">#FBF3F2</item>
+    </style>
+    <style name="Theme.RakaatCounter.Glass" parent="Theme.RakaatCounter">
+        <item name="headerTop">#0B3A2A</item>
+        <item name="headerBottom">#2E8B6B</item>
+        <item name="colorPrimary">#0E7A57</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#CCCFEBDD</item>
+        <item name="colorOnPrimaryContainer">#0B3A2A</item>
+        <item name="colorSecondaryContainer">#B3CFEBDD</item>
+        <item name="colorOnSecondaryContainer">#0B3A2A</item>
+        <item name="colorTertiary">#A8812C</item>
+        <item name="colorSurface">#8CFFFFFF</item>
+        <item name="colorOnSurface">#12231C</item>
+        <item name="colorOnSurfaceVariant">#4A5F55</item>
+        <item name="colorOutline">#99A9C7B8</item>
+        <item name="colorOutlineVariant">#66A9C7B8</item>
+        <item name="colorSurfaceContainerLow">#F2F7FBF5</item>
+        <item name="colorSurfaceContainer">#F2F3F8F1</item>
+        <item name="colorSurfaceContainerHigh">#F5F8FBF6</item>
+        <item name="colorSurfaceContainerHighest">#F5FDFEFB</item>
+        <item name="navigationViewStyle">@style/Widget.Yaqeen.Glass.NavigationView</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Yaqeen.Glass.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Yaqeen.Glass.BottomSheet</item>
+        <item name="android:windowBackground">@drawable/bg_glass_window</item>
+        <item name="android:colorBackground">#00000000</item>
+        <item name="android:statusBarColor">#00000000</item>
+    </style>
+</resources>

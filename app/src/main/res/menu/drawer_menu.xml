@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_nav_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/nav_counter"
+            android:icon="@drawable/ic_counter"
+            android:title="@string/nav_counter" />
+        <item
+            android:id="@+id/nav_tasbeeh"
+            android:icon="@drawable/ic_tasbeeh"
+            android:title="@string/nav_tasbeeh" />
+        <item
+            android:id="@+id/nav_duas"
+            android:icon="@drawable/ic_nav_dua"
+            android:title="@string/nav_duas" />
+        <item
+            android:id="@+id/nav_quran"
+            android:icon="@drawable/ic_nav_quran"
+            android:title="@string/nav_quran" />
+        <item
+            android:id="@+id/nav_khatmah"
+            android:icon="@drawable/ic_nav_khatmah"
+            android:title="@string/nav_khatmah" />
+        <item android:id="@+id/nav_hijri" android:icon="@drawable/ic_nav_hijri" android:title="التقويم الهجري" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/nav_settings" />
+    </group>
+</menu>

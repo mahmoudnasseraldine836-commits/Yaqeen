@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- No longer in the drawer menu; still used as the screen id for "المصادر" (opened from Settings). -->
+    <item name="nav_sources" type="id" />
+    <item name="pixel_skip_decoration" type="id"/>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same order as prayer_rakaat -->
+    <string-array name="prayer_titles">
+        <item>الفجر</item>
+        <item>الظهر</item>
+        <item>العصر</item>
+        <item>المغرب</item>
+        <item>العشاء</item>
+        <item>الوتر</item>
+        <item>نافلة</item>
+    </string-array>
+
+    <integer-array name="prayer_rakaat">
+        <item>2</item>
+        <item>4</item>
+        <item>4</item>
+        <item>3</item>
+        <item>4</item>
+        <item>3</item>
+        <item>2</item>
+    </integer-array>
+
+    <!-- Order must match the CalcMethod enum (LEVA, TEHRAN, LEBANON), then "custom" -->
+    <string-array name="calc_methods">
+        <item>جعفري - ليفا (قم)</item>
+        <item>جعفري - طهران</item>
+        <item>لبنان - تقويم المعراج</item>
+        <item>مخصّص</item>
+    </string-array>
+</resources>
